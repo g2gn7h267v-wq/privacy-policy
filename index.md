@@ -48,7 +48,7 @@ This application is not intended for children under the age of 13.
 
 For questions about this Privacy Policy, please contact:
 
-Email: [YOUR CONTACT EMAIL]
+Email: stints.dolmen.3w@icloud.com
 
 10. Policy Updates
 
